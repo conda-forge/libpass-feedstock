@@ -1,5 +1,5 @@
 {% set name = "libpass" %}
-{% set version = "1.9.4" %}
+{% set version = "1.9.6" %}
 
 package:
   name: {{ name|lower }}
@@ -7,7 +7,7 @@ package:
 
 source:
   url: https://files.pythonhosted.org/packages/source/{{ name[0] }}/{{ name }}/libpass-{{ version }}.tar.gz
-  sha256: 4ff9a5ebf51aad1e8164453bc29c4a06926cf175a9501d87205612ba247f3cbd
+  sha256: 11e348b81699354b2bf04675d5e044682ead3fe0da50fa642abc141adce5493b
 
 build:
   noarch: python
@@ -19,6 +19,7 @@ requirements:
     - python {{ python_min }}
     - hatchling
     - pip
+    - uv-build
   run:
     - python >={{ python_min }}
 
